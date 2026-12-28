@@ -1,4 +1,4 @@
-# Devtiro Event Ticket App
+# Event Ticket App
 
 This is the backend and frontend source code for the Devtiro event ticket app build published June
 2025.
